@@ -1,2 +1,0 @@
-Refactor candidate
-Testing needed
